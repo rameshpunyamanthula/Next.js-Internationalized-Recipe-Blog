@@ -1,0 +1,25 @@
+{
+  "all_recipes": "Toutes les recettes",
+  "search_placeholder": "Rechercher des recettes...",
+  "all_categories": "Toutes les catégories",
+
+  "ingredients_heading": "Ingrédients",
+  "instructions_heading": "Instructions",
+  "read_more": "Lire la suite",
+
+  "newsletter_placeholder": "Entrez votre email",
+  "newsletter_button": "S’abonner",
+  "newsletter_success": "Merci pour votre abonnement !",
+  "newsletter_error": "Veuillez entrer une adresse email valide.",
+
+  "difficulty": "Difficulté",
+  "cooking_time": "Temps de cuisson",
+   "share_on_twitter": "Partager sur Twitter",
+  "categories": {
+    "breakfast": "Petit-déjeuner",
+    "healthy": "Sain",
+    "dessert": "Dessert",
+    "dinner": "Dîner",
+    "uncategorized": "Non classé"
+  }
+}

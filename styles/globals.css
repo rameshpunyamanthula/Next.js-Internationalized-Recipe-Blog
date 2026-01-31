@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===========================
+   🖨️ PRINT STYLES (REQUIRED)
+   =========================== */
+@media print {
+  /* Hide non-essential UI */
+  header,
+  nav,
+  footer,
+  a,
+  button,
+  [data-testid="language-switcher"],
+  [data-testid^="social-share"],
+  [data-testid="comments-list"] {
+    display: none !important;
+  }
+
+  /* Clean print layout */
+  body {
+    background: white !important;
+    color: black !important;
+  }
+
+  /* Remove dark UI artifacts */
+  * {
+    box-shadow: none !important;
+    background: transparent !important;
+  }
+
+  /* Images print correctly */
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+}

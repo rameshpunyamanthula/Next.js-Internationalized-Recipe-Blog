@@ -367,8 +367,3 @@ Clean, maintainable architecture
 It is production-ready, extensible, and adheres strictly to modern Next.js best practices.
 
 
----
-
-Author
-
-Developed as part of a frontend engineering assessment demonstrating proficiency in Next.js, i18n, headless CMS integration, and modern web architecture.
